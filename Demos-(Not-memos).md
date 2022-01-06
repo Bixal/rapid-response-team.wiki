@@ -1,5 +1,9 @@
 These are links to videos of our cycle demos. The videos are currently only available to people inside the Bixal organization. Everyone can see previous cycle milestones and related content in our [team wiki](https://github.com/Bixal/rapid-response-team/milestones?state=closed).
 
+## [Cycle 9]()
+
+- [Bixal brand guide site](https://bixal.github.io/brand-guide/)
+
 ## [Cycle 8](https://bixal365.sharepoint.com/sites/RapidResponse/Shared%20Documents/General/Demos%20(not%20memos)/Cycle%208%20demo-20211123_150943-Meeting%20Recording.mp4)
 
 - Onboarding experience project
