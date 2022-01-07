@@ -2,7 +2,7 @@ These are links to videos of our cycle demos. The videos are currently only avai
 
 ## [Cycle 9]()
 
-- [Bixal brand guide site](https://bixal.github.io/brand-guide/)
+- [Bixal brand guide site](https://github.com/Bixal/brand-guide)
 
 ## [Cycle 8](https://bixal365.sharepoint.com/sites/RapidResponse/Shared%20Documents/General/Demos%20(not%20memos)/Cycle%208%20demo-20211123_150943-Meeting%20Recording.mp4)
 
