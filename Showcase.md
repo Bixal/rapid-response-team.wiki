@@ -1,5 +1,9 @@
 Here are some examples of our work, including both concept projects and tools for rapid prototyping.
 
+## [Bixal brand guide](https://bixal.github.io/brand-guide/)
+
+A publicly available website that organizes information about the Bixal brand in a clear, accessible, and useful way so various stakeholders can find what they need and get guidance on how to use it. [Source code](https://github.com/Bixal/brand-guide)
+
 ## [USWDS design tokens guide](https://bixal.github.io/uswds-design-tokens-guide/)
 
 A guide for helping designers progressively understand and apply the use of design tokens in their work — ultimately increasing adoption of the U.S. Web Design System among digital services teams working on government websites. [Source code](https://github.com/Bixal/uswds-design-tokens-guide)
