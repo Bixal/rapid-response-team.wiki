@@ -1,6 +1,6 @@
 These are links to videos of our cycle demos. The videos are currently only available to people inside the Bixal organization. Everyone can see previous cycle milestones and related content in our [team wiki](https://github.com/Bixal/rapid-response-team/milestones?state=closed).
 
-## [Cycle 9](https://bixal365-my.sharepoint.com/:v:/g/personal/demi_johnson_bixal_com/Ea_WpvglGb1AkBdKu8bb310BXumGZe-ztQEpgT-TSna9uA)
+## [Cycle 9](https://bixal365-my.sharepoint.com/:v:/g/personal/demi_johnson_bixal_com/Ea_WpvglGb1AkBdKu8bb310B-gE6cgEGU-RmcoT2xbDCQQ?e=DBhdpK)
 
 - [Bixal brand guide site](https://github.com/Bixal/brand-guide)
 
